@@ -1,27 +1,34 @@
-# Merhaba, ben Furkan Çavuşlu 👋
+```bash
+furkan@github:~$ whoami
+Furkan Çavuşlu — Computer Engineering Student | Türkiye
 
-Bilgisayar Mühendisliği öğrencisiyim. **Python**, **görüntü işleme (computer vision)**, **otonom sistemler**, **masaüstü uygulamaları** ve **gömülü yazılım** üzerine projeler geliştiriyorum.
+furkan@github:~$ cat focus.txt
+Computer Vision, Autonomous Systems, Desktop Apps & Embedded Systems.
+Less boilerplate, more shipping real working products.
 
----
+furkan@github:~$ ls -1 ~/projects
+Desktop-Projects/             # Windows & Ubuntu desktop apps (3D wallpaper, MonitorOSD, RGB)
+FATIH-ROBOTEK-YAZILIM/        # 2026 Robotek competition software
+okul-projeleri/               # University coursework projects (BIL 305 / BIL 307)
+Embedded-Software-Projects/   # Embedded systems work
 
-### Öne Çıkan Projeler
+furkan@github:~$ cat links.txt
+LinkedIn  ->  https://www.linkedin.com/in/furkancavuslu/
+Instagram ->  https://www.instagram.com/furkancavuslu/
+GitHub    ->  https://github.com/Furkann5454
+```
 
-- **[Desktop-Projects](https://github.com/Furkann5454/Desktop-Projects)** — Windows ve Ubuntu için masaüstü uygulamaları (canlı 3B güneş sistemi duvar kağıdı, DDC/CI monitör ayar aracı `MonitorOSD`, klavye RGB efektleri).
-- **[FATIH-ROBOTEK-YAZILIM](https://github.com/Furkann5454/FATIH-ROBOTEK-YAZILIM)** — 2026 Robotek yarışması yazılım geliştirmeleri.
-- **[okul-projeleri](https://github.com/Furkann5454/okul-projeleri)** — BIL 305 ve BIL 307 ders projeleri (Jupyter Notebook).
-- **[Embedded-Software-Projects](https://github.com/Furkann5454/Embedded-Software-Projects)** — Gömülü sistem / C++ projeleri.
+<p align="left">
+  <a href="https://www.linkedin.com/in/furkancavuslu/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/furkancavuslu/">Instagram</a>
+</p>
 
----
+<br />
 
-### Teknolojiler & Araçlar
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-📍 Türkiye
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
