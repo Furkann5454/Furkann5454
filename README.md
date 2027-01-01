@@ -13,3 +13,9 @@ A few things I've worked on:
 - **[Embedded-Software-Projects](https://github.com/Furkann5454/Embedded-Software-Projects)** — Embedded systems work.
 
 You can also find me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** and **[Instagram](https://www.instagram.com/furkancavuslu/)**.
+
+<br />
+
+<p align="center">
+  <img src="./orbit.svg" alt="Furkann5454 orbital view" width="100%" />
+</p>
