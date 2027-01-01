@@ -1,18 +1,20 @@
 ### Hey, I'm Furkan
 
-I'm a Computer Engineering student based in Türkiye.
+I'm a Computer Engineering student based in Türkiye, interested in **autonomous systems, computer vision, embedded systems, and desktop applications.**
 
-I spend most of my time building around **autonomous systems**, **computer vision**, **desktop/system tools**, and working on **my own microcontroller**. I really enjoy developing on **Linux** and building utilities I actually use every day on my Ubuntu + Windows setup, like [Desktop-Projects](https://github.com/Furkann5454/Desktop-Projects).
+I enjoy building practical software, experimenting with microcontrollers, and developing tools that I actually use in my daily life on Linux and Windows.
 
-I use AI heavily in my daily workflow to skip boilerplate, prototype faster, and focus on system design and shipping real working products.
+I use AI-assisted development to accelerate prototyping, debugging, and development while focusing on system design and practical solutions.
 
-Some of my public work is pinned below, while ongoing experiments and team/game projects live in private repos until they're ready.
+**What I work on:**
 
-**Quick notes:**
-- Built software for autonomous systems, swarm vision, and robotics competitions
-- Focused on turning ideas into working prototypes fast with AI-assisted workflows
-- Always tinkering with hardware, new tools, games, and automation ideas
+- Autonomous systems and robotics
+- Computer vision and Edge AI
+- Linux and Windows desktop applications
+- Embedded systems and microcontroller projects
+- Automation tools and game development with AI
 
+Some of my public projects are pinned below, while other experiments and team projects remain private until they're ready.
 
 <br />
 
