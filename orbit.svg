@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" fill="none">
+  <defs>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8e1" stop-opacity="1" />
+      <stop offset="28%" stop-color="#f5c77e" stop-opacity="0.7" />
+      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bgFade" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#111823" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Seamless dark canvas matching GitHub dark mode -->
+  <rect width="800" height="200" rx="12" fill="#0d1117" />
+  <rect width="800" height="200" rx="12" fill="url(#bgFade)" />
+  <rect x="0.5" y="0.5" width="799" height="199" rx="11.5" stroke="#21262d" stroke-width="1" />
+
+  <!-- Subtle distant starfield -->
+  <g fill="#8b949e">
+    <circle cx="58" cy="34" r="0.8" opacity="0.4" />
+    <circle cx="112" cy="148" r="1.0" opacity="0.3" />
+    <circle cx="174" cy="46" r="0.7" opacity="0.5" />
+    <circle cx="226" cy="164" r="0.8" opacity="0.35" />
+    <circle cx="64" cy="112" r="0.6" opacity="0.25" />
+    <circle cx="298" cy="24" r="0.7" opacity="0.3" />
+    <circle cx="512" cy="172" r="0.9" opacity="0.35" />
+    <circle cx="588" cy="30" r="0.7" opacity="0.45" />
+    <circle cx="642" cy="154" r="1.0" opacity="0.28" />
+    <circle cx="716" cy="42" r="0.8" opacity="0.4" />
+    <circle cx="748" cy="126" r="0.7" opacity="0.3" />
+    <circle cx="684" cy="88" r="0.6" opacity="0.25" />
+    <circle cx="486" cy="22" r="0.6" opacity="0.3" />
+    <circle cx="348" cy="180" r="0.8" opacity="0.25" />
+  </g>
+
+  <!-- Minimal corner telemetry -->
+  <text x="20" y="24" fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">FURKANN5454 // ORBITAL VIEW</text>
+  <text x="780" y="24" text-anchor="end" fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">TR · SYSTEM ONLINE</text>
+
+  <!-- Tilted concentric orbital system -->
+  <g transform="translate(400, 104)">
+    <!-- Hairline orbits -->
+    <ellipse rx="56" ry="18" stroke="#30363d" stroke-width="0.9" opacity="0.8" />
+    <ellipse rx="112" ry="34" stroke="#30363d" stroke-width="0.9" opacity="0.65" />
+    <ellipse rx="178" ry="52" stroke="#30363d" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.55" />
+    <ellipse rx="248" ry="70" stroke="#21262d" stroke-width="0.9" opacity="0.6" />
+
+    <!-- Central star -->
+    <circle r="28" fill="url(#sunGlow)">
+      <animate attributeName="r" values="26;31;26" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle r="6.5" fill="#fff6d6" filter="url(#softGlow)" />
+
+    <!-- Planet 1 (inner - cyan) -->
+    <g>
+      <circle r="3.2" fill="#58a6ff" filter="url(#softGlow)">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M -56,0 A 56,18 0 1,0 56,0 A 56,18 0 1,0 -56,0" />
+      </circle>
+    </g>
+
+    <!-- Planet 2 (mid-inner - emerald) -->
+    <g>
+      <circle r="4.2" fill="#3fb950" filter="url(#softGlow)">
+        <animateMotion dur="16s" begin="-4s" repeatCount="indefinite" path="M 112,0 A 112,34 0 1,0 -112,0 A 112,34 0 1,0 112,0" />
+      </circle>
+    </g>
+
+    <!-- Planet 3 (mid-outer - soft indigo/silver with subtle ring) -->
+    <g>
+      <animateMotion dur="26s" begin="-11s" repeatCount="indefinite" path="M -178,0 A 178,52 0 1,0 178,0 A 178,52 0 1,0 -178,0" />
+      <ellipse rx="10" ry="3.2" stroke="#8b949e" stroke-width="0.9" opacity="0.65" transform="rotate(-18)" />
+      <circle r="4.8" fill="#c9d1d9" />
+    </g>
+
+    <!-- Planet 4 (outer - warm amber) -->
+    <g>
+      <circle r="3.6" fill="#d29922" filter="url(#softGlow)">
+        <animateMotion dur="38s" begin="-21s" repeatCount="indefinite" path="M 248,0 A 248,70 0 1,0 -248,0 A 248,70 0 1,0 248,0" />
+      </circle>
+    </g>
+  </g>
+
+  <!-- Subtle bottom axis tick -->
+  <line x1="20" y1="184" x2="780" y2="184" stroke="#161b22" stroke-width="1" />
+  <text x="20" y="178" fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">vision  ·  autonomy  ·  desktop  ·  embedded</text>
+  <text x="780" y="178" text-anchor="end" fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8">github.com/Furkann5454</text>
+</svg>
