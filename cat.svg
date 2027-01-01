@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 72" width="100%" fill="none">
+  <!-- Transparent/seamless on GitHub dark mode -->
+  <g transform="translate(380, 0)">
+    <!-- Soft tiny floor shadow -->
+    <ellipse cx="40" cy="64" rx="26" ry="4" fill="#010409" opacity="0.65" />
+
+    <!-- Gently swaying tail -->
+    <path d="M 55 58 C 72 58, 78 44, 70 32" stroke="#1f242c" stroke-width="6" stroke-linecap="round" fill="none">
+      <animate attributeName="d"
+        values="M 55 58 C 72 58, 78 44, 70 32;M 55 58 C 76 54, 82 38, 76 26;M 55 58 C 72 58, 78 44, 70 32"
+        dur="2.8s" repeatCount="indefinite" />
+    </path>
+    <path d="M 55 58 C 72 58, 78 44, 70 32" stroke="#30363d" stroke-width="1.2" stroke-linecap="round" fill="none">
+      <animate attributeName="d"
+        values="M 55 58 C 72 58, 78 44, 70 32;M 55 58 C 76 54, 82 38, 76 26;M 55 58 C 72 58, 78 44, 70 32"
+        dur="2.8s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Cat body seen from behind -->
+    <path d="M 22 63 C 22 44, 28 36, 40 36 C 52 36, 58 44, 58 63 Z" fill="#1f242c" stroke="#30363d" stroke-width="1.2" />
+
+    <!-- Playful raised right paw batting upward toward Pac-Man -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate"
+        values="0 52 44; -28 52 44; 8 52 44; -20 52 44; 0 52 44; 0 52 44"
+        keyTimes="0; 0.14; 0.28; 0.42; 0.56; 1"
+        dur="2.6s" repeatCount="indefinite" />
+      <path d="M 52 44 C 60 36, 62 24, 56 16" stroke="#1f242c" stroke-width="8" stroke-linecap="round" fill="none" />
+      <path d="M 52 44 C 60 36, 62 24, 56 16" stroke="#30363d" stroke-width="1.1" stroke-linecap="round" fill="none" />
+      <circle cx="56" cy="14" r="4.8" fill="#1f242c" stroke="#30363d" stroke-width="1.1" />
+      <!-- Tiny soft pink paw pad -->
+      <circle cx="55.2" cy="12.5" r="1.1" fill="#f778ba" opacity="0.7" />
+      <circle cx="57.6" cy="13.2" r="1.0" fill="#f778ba" opacity="0.7" />
+    </g>
+
+    <!-- Subtle swipe sparkle when paw bats upward -->
+    <g stroke="#e3b341" stroke-width="1.2" stroke-linecap="round">
+      <line x1="56" y1="6" x2="54" y2="1">
+        <animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.14;0.26;1" dur="2.6s" repeatCount="indefinite" />
+      </line>
+      <line x1="62" y1="9" x2="67" y2="6">
+        <animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.16;0.28;1" dur="2.6s" repeatCount="indefinite" />
+      </line>
+    </g>
+
+    <!-- Cat head seen from behind (watching Pac-Man above) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate"
+        values="0 40 32; -5 40 32; 4 40 32; 0 40 32"
+        dur="3.6s" repeatCount="indefinite" />
+      <!-- Left & right ears -->
+      <polygon points="27,26 23,12 35,20" fill="#1f242c" stroke="#30363d" stroke-width="1.2" stroke-linejoin="round" />
+      <polygon points="53,26 57,12 45,20" fill="#1f242c" stroke="#30363d" stroke-width="1.2" stroke-linejoin="round" />
+      <!-- Subtle ear inner rim -->
+      <polygon points="28,23 26,15 33,20" fill="#30363d" opacity="0.45" />
+      <polygon points="52,23 54,15 47,20" fill="#30363d" opacity="0.45" />
+      <!-- Head circle -->
+      <circle cx="40" cy="28" r="14" fill="#1f242c" stroke="#30363d" stroke-width="1.2" />
+    </g>
+  </g>
+</svg>
