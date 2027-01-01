@@ -10,7 +10,7 @@ Some of my public work is pinned below, while ongoing experiments and team/game 
 
 **Quick notes:**
 - Built software for autonomous systems, swarm vision, and robotics competitions
-- Daily setup: Ubuntu + Windows dual-boot
+- Focused on turning ideas into working prototypes fast with AI-assisted workflows
 - Always tinkering with hardware, new tools, games, and automation ideas
 
 You can reach me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** or **[Instagram](https://www.instagram.com/furkancavuslu/)**.
@@ -19,4 +19,13 @@ You can reach me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** o
 
 <p align="center">
   <img src="./orbit.svg" alt="Furkann5454 orbital view" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph-dark.svg" />
+  </picture>
+  <img src="./cat.svg" alt="cat batting at pacman" width="100%" />
 </p>
