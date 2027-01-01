@@ -10,7 +10,7 @@ A few things I've worked on:
 - **[Desktop-Projects](https://github.com/Furkann5454/Desktop-Projects)** — Cross-platform desktop apps for Windows and Ubuntu (live 3D solar system wallpaper, DDC/CI monitor controller, keyboard RGB effects).
 - **[FATIH-ROBOTEK-YAZILIM](https://github.com/Furkann5454/FATIH-ROBOTEK-YAZILIM)** — Software for the 2026 Robotek competition.
 - **[okul-projeleri](https://github.com/Furkann5454/okul-projeleri)** — University coursework projects (BIL 305 & BIL 307).
-- **[Embedded-Software-Projects](https://github.com/Furkann5454/Embedded-Software-Projects)** — Embedded systems work.
+- **[Self-Projects](https://github.com/Furkann5454/Self-Projects)** — Personal mini-projects, desktop/network apps, and ESP8266/ESP32 embedded experiments.
 
 You can also find me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** and **[Instagram](https://www.instagram.com/furkancavuslu/)**.
 
