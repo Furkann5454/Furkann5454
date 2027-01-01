@@ -9,7 +9,7 @@ I use AI heavily in my daily workflow to skip boilerplate, prototype faster, and
 Some of my public work is pinned below, while ongoing experiments and team/game projects live in private repos until they're ready.
 
 **Quick notes:**
-- Built software for autonomous surface vehicle (İDA), swarm vision, and robotics competitions
+- Built software for autonomous systems, swarm vision, and robotics competitions
 - Daily setup: Ubuntu + Windows dual-boot
 - Always tinkering with new tools, games, and automation ideas
 
