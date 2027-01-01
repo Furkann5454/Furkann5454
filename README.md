@@ -21,11 +21,11 @@ You can reach me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** o
   <img src="./orbit.svg" alt="Furkann5454 orbital view" width="100%" />
 </p>
 
-<p align="center">
+<div align="center">
+  <img src="./cat.svg" alt="cat peeking and batting at pacman" width="100%" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph.svg" />
     <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph-dark.svg" />
   </picture>
-  <img src="./cat.svg" alt="cat batting at pacman" width="100%" />
-</p>
+</div>
