@@ -1,18 +1,19 @@
-### Hey there! 👋
+### Hey, I'm Furkan
 
-I'm **Furkan Çavuşlu**, a Computer Engineering student based in Türkiye.
+I'm a Computer Engineering student based in Türkiye.
 
-I like turning ideas into real working tools — mostly around **computer vision**, **autonomous systems**, **desktop apps**, and **embedded systems**.
+I spend most of my time building around **autonomous systems**, **computer vision**, and **desktop/system tools**. I really enjoy developing on **Linux** and building utilities I actually use every day on my Ubuntu + Windows setup, like [Desktop-Projects](https://github.com/Furkann5454/Desktop-Projects).
 
-If I think something should exist or work better, I usually just build it and ship it.
+I use AI heavily in my daily workflow to skip boilerplate, prototype faster, and focus on system design and shipping real working products.
 
-A few things I've worked on:
-- **[Desktop-Projects](https://github.com/Furkann5454/Desktop-Projects)** — Cross-platform desktop apps for Windows and Ubuntu (live 3D solar system wallpaper, DDC/CI monitor controller, keyboard RGB effects).
-- **[FATIH-ROBOTEK-YAZILIM](https://github.com/Furkann5454/FATIH-ROBOTEK-YAZILIM)** — Software for the 2026 Robotek competition.
-- **[okul-projeleri](https://github.com/Furkann5454/okul-projeleri)** — University coursework projects (BIL 305 & BIL 307).
-- **[Self-Projects](https://github.com/Furkann5454/Self-Projects)** — Personal mini-projects, desktop/network apps, and ESP8266/ESP32 embedded experiments.
+Some of my public work is pinned below, while ongoing experiments and team/game projects live in private repos until they're ready.
 
-You can also find me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** and **[Instagram](https://www.instagram.com/furkancavuslu/)**.
+**Quick notes:**
+- Built software for autonomous surface vehicle (İDA), swarm vision, and robotics competitions
+- Daily setup: Ubuntu + Windows dual-boot
+- Always tinkering with new tools, games, and automation ideas
+
+You can reach me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** or **[Instagram](https://www.instagram.com/furkancavuslu/)**.
 
 <br />
 
