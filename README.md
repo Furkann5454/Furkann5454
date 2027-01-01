@@ -22,7 +22,7 @@ You can reach me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** o
 </p>
 
 <div align="center">
-  <img src="./peeking-cat.svg" alt="cat peeking and batting at pacman" width="100%" />
+  <img src="./cute-white-cat.svg" alt="cute white cat peeking over pacman" width="100%" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph.svg" />
