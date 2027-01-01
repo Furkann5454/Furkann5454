@@ -13,7 +13,6 @@ Some of my public work is pinned below, while ongoing experiments and team/game 
 - Focused on turning ideas into working prototypes fast with AI-assisted workflows
 - Always tinkering with hardware, new tools, games, and automation ideas
 
-You can reach me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** or **[Instagram](https://www.instagram.com/furkancavuslu/)**.
 
 <br />
 
