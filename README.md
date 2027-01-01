@@ -22,7 +22,7 @@ You can reach me on **[LinkedIn](https://www.linkedin.com/in/furkancavuslu/)** o
 </p>
 
 <div align="center">
-  <img src="./luffy-cat.svg" alt="white cat in straw hat watching pacman" width="100%" />
+  <img src="./strawhat-cat.svg" alt="white cat wearing Luffy straw hat" width="100%" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Furkann5454/Furkann5454/output/pacman-contribution-graph.svg" />
