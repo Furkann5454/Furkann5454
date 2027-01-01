@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 92" width="100%" fill="none">
+  <!-- Larger, crisp front-facing cat peeking over the top edge of Pac-Man -->
+  <g transform="translate(345, 4) scale(1.12)">
+    <!-- Swaying tail behind on the right -->
+    <path d="M 88 78 C 108 75, 118 56, 108 36" stroke="#2d333b" stroke-width="7" stroke-linecap="round" fill="none">
+      <animate attributeName="d"
+        values="M 88 78 C 108 75, 118 56, 108 36;M 88 78 C 114 68, 124 46, 116 26;M 88 78 C 108 75, 118 56, 108 36"
+        dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 88 78 C 108 75, 118 56, 108 36" stroke="#6e7681" stroke-width="1.3" stroke-linecap="round" fill="none">
+      <animate attributeName="d"
+        values="M 88 78 C 108 75, 118 56, 108 36;M 88 78 C 114 68, 124 46, 116 26;M 88 78 C 108 75, 118 56, 108 36"
+        dur="3s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Ears -->
+    <polygon points="24,42 16,10 44,27" fill="#2d333b" stroke="#6e7681" stroke-width="1.6" stroke-linejoin="round" />
+    <polygon points="27,36 22,17 40,28" fill="#f778ba" opacity="0.38" />
+    <polygon points="88,42 96,10 68,27" fill="#2d333b" stroke="#6e7681" stroke-width="1.6" stroke-linejoin="round" />
+    <polygon points="85,36 90,17 72,28" fill="#f778ba" opacity="0.38" />
+
+    <!-- Head peeking above the rim -->
+    <path d="M 14 78 C 14 42, 30 23, 56 23 C 82 23, 98 42, 98 78 Z" fill="#2d333b" stroke="#6e7681" stroke-width="1.6" />
+
+    <!-- Subtle tabby stripes on forehead -->
+    <path d="M 49 26 L 49 34 M 56 24 L 56 35 M 63 26 L 63 34" stroke="#484f58" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Crisp whiskers -->
+    <g stroke="#8b949e" stroke-width="1.2" stroke-linecap="round" opacity="0.85">
+      <line x1="22" y1="56" x2="2" y2="51" />
+      <line x1="22" y1="61" x2="0" y2="62" />
+      <line x1="90" y1="56" x2="110" y2="51" />
+      <line x1="90" y1="61" x2="112" y2="62" />
+    </g>
+
+    <!-- Big expressive eyes looking down and scanning left-right at Pac-Man -->
+    <g>
+      <!-- Left eye -->
+      <ellipse cx="38" cy="50" rx="10" ry="9" fill="#0d1117" stroke="#c9d1d9" stroke-width="1">
+        <animate attributeName="ry" values="9;9;0.7;9;9" keyTimes="0;0.46;0.5;0.54;1" dur="4.6s" repeatCount="indefinite" />
+      </ellipse>
+      <g>
+        <animateTransform attributeName="transform" type="translate"
+          values="-3.6 2.6; 3.6 2.8; 0 3.2; -3.2 2.4; 3.2 3.0; -3.6 2.6"
+          dur="4.2s" repeatCount="indefinite" />
+        <ellipse cx="38" cy="50" rx="5" ry="5.5" fill="#f2cc60">
+          <animate attributeName="ry" values="5.5;5.5;0.2;5.5;5.5" keyTimes="0;0.46;0.5;0.54;1" dur="4.6s" repeatCount="indefinite" />
+        </ellipse>
+        <ellipse cx="38" cy="50" rx="2.3" ry="3.8" fill="#0d1117" />
+        <circle cx="36.2" cy="47.8" r="1.4" fill="#ffffff" />
+      </g>
+
+      <!-- Right eye -->
+      <ellipse cx="74" cy="50" rx="10" ry="9" fill="#0d1117" stroke="#c9d1d9" stroke-width="1">
+        <animate attributeName="ry" values="9;9;0.7;9;9" keyTimes="0;0.46;0.5;0.54;1" dur="4.6s" repeatCount="indefinite" />
+      </ellipse>
+      <g>
+        <animateTransform attributeName="transform" type="translate"
+          values="-3.6 2.6; 3.6 2.8; 0 3.2; -3.2 2.4; 3.2 3.0; -3.6 2.6"
+          dur="4.2s" repeatCount="indefinite" />
+        <ellipse cx="74" cy="50" rx="5" ry="5.5" fill="#f2cc60">
+          <animate attributeName="ry" values="5.5;5.5;0.2;5.5;5.5" keyTimes="0;0.46;0.5;0.54;1" dur="4.6s" repeatCount="indefinite" />
+        </ellipse>
+        <ellipse cx="74" cy="50" rx="2.3" ry="3.8" fill="#0d1117" />
+        <circle cx="72.2" cy="47.8" r="1.4" fill="#ffffff" />
+      </g>
+    </g>
+
+    <!-- Cute pink nose & smile -->
+    <polygon points="53,61 59,61 56,64.5" fill="#f778ba" />
+    <path d="M 50 67.5 Q 53 70.5 56 66 Q 59 70.5 62 67.5" stroke="#c9d1d9" stroke-width="1.2" stroke-linecap="round" fill="none" />
+
+    <!-- Left paw resting on top edge -->
+    <g>
+      <ellipse cx="26" cy="76" rx="10.5" ry="5.8" fill="#2d333b" stroke="#6e7681" stroke-width="1.4" />
+      <line x1="22" y1="73.5" x2="22" y2="79" stroke="#6e7681" stroke-width="1" stroke-linecap="round" />
+      <line x1="30" y1="73.5" x2="30" y2="79" stroke="#6e7681" stroke-width="1" stroke-linecap="round" />
+    </g>
+
+    <!-- Right paw occasionally batting downward! -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0; 0 0; -4 6; 2 2; -2 7; 0 0; 0 0"
+        keyTimes="0; 0.55; 0.64; 0.72; 0.8; 0.9; 1"
+        dur="3.2s" repeatCount="indefinite" />
+      <ellipse cx="86" cy="76" rx="10.5" ry="6" fill="#2d333b" stroke="#6e7681" stroke-width="1.4" />
+      <line x1="82" y1="73.5" x2="82" y2="79" stroke="#6e7681" stroke-width="1" stroke-linecap="round" />
+      <line x1="90" y1="73.5" x2="90" y2="79" stroke="#6e7681" stroke-width="1" stroke-linecap="round" />
+    </g>
+
+    <!-- Tiny gold tap sparks -->
+    <g stroke="#f2cc60" stroke-width="1.3" stroke-linecap="round">
+      <line x1="98" y1="74" x2="106" y2="69">
+        <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.62;0.66;0.74;1" dur="3.2s" repeatCount="indefinite" />
+      </line>
+      <line x1="100" y1="66" x2="106" y2="60">
+        <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.78;0.82;0.9;1" dur="3.2s" repeatCount="indefinite" />
+      </line>
+    </g>
+  </g>
+</svg>
